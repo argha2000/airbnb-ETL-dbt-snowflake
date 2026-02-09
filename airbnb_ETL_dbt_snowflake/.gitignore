@@ -1,0 +1,10 @@
+
+target/
+dbt_packages/
+logs/
+.venv/
+.qodo/
+uv.lock
+profiles_copy.yml
+.vscode/
+dbt_project.yml
